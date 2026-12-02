@@ -1,8 +1,8 @@
-# WebDesign13-Night · Pearl Tea
+# WebDesign13-MilkTea 珍珠奶茶瀑布
 
 ![Pearl Tea 桌面首页实机截图，焦糖色竖排标题围绕俯视的黑糖珍珠奶茶杯](assets/cover.webp)
 
-**Pearl Tea** 是一个为虚构黑糖珍珠奶茶品牌设计的交互式产品页。访问者点一下吸管就能刺破封膜，随后沿着奶茶漫过屏幕的方向，滚动经过 **Boba Hours** 和 **Toppings** 两个场景。
+**MilkFall** 是一个为虚构黑糖珍珠奶茶品牌设计的交互式产品页。访问者点一下吸管就能刺破封膜，随后沿着奶茶漫过屏幕的方向，滚动经过 **Boba Hours** 和 **Toppings** 两个场景。
 
 ## 设计理念
 
